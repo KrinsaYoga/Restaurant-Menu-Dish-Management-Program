@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1796570822 source:c:\users\user\documents\codeblock\tubes\hidangan.cpp
+	"hidangan.h"
+	<iostream>
+
+1796570822 c:\users\user\documents\codeblock\tubes\hidangan.h
+	<string>
+
+1796885516 source:c:\users\user\documents\codeblock\tubes\main.cpp
+	"hidangan.h"
+	<iostream>
+	<string>
+
